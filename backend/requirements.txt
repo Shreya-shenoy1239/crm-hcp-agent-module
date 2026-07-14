@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain
+langgraph
+langchain-groq
+sqlalchemy
+python-dotenv
+pydantic
+pydantic-settings
+python-multipart
+httpx
